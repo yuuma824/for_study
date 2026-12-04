@@ -15,7 +15,7 @@ omega[0] = 0.0
 
 for i in range(len(t)-1):
     omega[i+1] = omega[i] - g*np.sin(theta[i])*dt/L
-    theta[i+1] = theta[i] + omega[i+i]*dt 
+    theta[i+1] = theta[i] + omega[i+1]*dt 
 
 plt.plot(t,theta,label = "theta(t)")
 plt.xlabel("t")
