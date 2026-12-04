@@ -1,3 +1,4 @@
+#Damped Harmonic Oscillators
 class DampedOscillator:
     def __init__(self, x, v, k, gamma, m=1.0):
         self.x = x

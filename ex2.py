@@ -1,4 +1,4 @@
-k = 100
+k = 100 #Elastic Potential Energy Calculation
 displacements = [0.1, -0.25, 0.05, 0.3, -0.15]
 over_limit_list = []
 

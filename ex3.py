@@ -1,9 +1,9 @@
-dt = 0.1
+dt = 0.1 #Particle Motion and Kinetic Energy
 m = 1
 updated_particles = {}
 K = 0
 particles = {
-    "particle_A": (0.0, 2.0),   # (位置x, 速度v)
+    "particle_A": (0.0, 2.0),   #位置,速度
     "particle_B": (1.5, -1.0),
     "particle_C": (-2.0, 3.0)
 }

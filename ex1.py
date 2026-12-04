@@ -1,4 +1,4 @@
-m = 2
+m = 2 #Kinetic Energy Calculation
 velocities = [1.5, -2.0, 0.0, 3.5, -1.0]
 high_energy_list = []
 

@@ -1,9 +1,9 @@
-myu=1.0
+myu=1.0 #Spin Relaxation in a Local Magnetic Field
 total_energy = 0
 relaxed_spins = {}
 
 spins = {
-    "site_1": (1, 0.5),    # (スピンs, 局所磁場h)
+    "site_1": (1, 0.5),    # スピン,局所磁場
     "site_2": (-1, 1.2),
     "site_3": (1, -0.8)
 }
