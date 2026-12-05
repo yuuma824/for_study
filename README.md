@@ -14,4 +14,4 @@ Pythonを用いての実装、学習記録をまとめています
 * Python 3.14
 
 ## 実行結果サンプル
-![空気抵抗のある斜方投射](projectile_motion.png)
+![空気抵抗のある斜方投射](2D_Projectile_Motion_with_Air_Resistance.png)
