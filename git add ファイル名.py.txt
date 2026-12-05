@@ -1,0 +1,42 @@
+git add ファイル名.py
+git commit -m "ここにコメント"
+git push
+
+git add README.md
+git commit -m "READMEを追加"
+git push
+
+git add .
+git commit -m "シミュレーション結果のグラフ画像を追加"
+git push
+
+git add .
+git commit -m "ex2.pyのファイル名を変更"
+git push
+
+git add 2D_Projectile_Motion_with_Air_Resistance.py
+git commit -m "コードを追加"
+git push
+
+## 実行結果サンプル
+![空気抵抗のある斜方投射](projectile_motion.png)
+
+git add README.md
+git commit -m "参考画像を追加"
+git push
+
+py2.py	Simple Harmonic Oscillator Simulation
+py3.py	Projectile Motion with Air Resistance
+py4.py	Nonlinear Pendulum Simulation
+py5.py	Nonlinear Pendulum Using the Runge-Kutta Method
+py6.py	Double Pendulum Simulation
+py7.py	Double Pendulum Animation
+py8.py	Helical Motion of a Charged Particle in a Magnetic Field
+py9.py	Helical Motion in a Uniform Magnetic Field
+py10.py	Electric Potential of an Electric Dipole
+py11.pydamped_pendulum.pyDamped Pendulum Simulation (減衰振り子)  
+py12.pywien_filter.pyWien Filter (Velocity Selector) (速度選択器)   
+py13.pyplanetary_orbit.pyPlanetary Orbit under Universal Gravitation (万有引力による惑星軌道)   py14.py1d_random_walk.py1D Random Walk (1次元ランダムウォーク)   
+py15.py2d_ising_model.py2D Ising Model via Metropolis Algorithm (メトロポリス法による2次元イジング模型)   py16.pymajority_vote_model.py2D Majority Vote Model (2次元多数決モデル)   
+py17.pymajority_vote_animation.py2D Majority Vote Model (Animation) (多数決モデルのアニメーション)   
+

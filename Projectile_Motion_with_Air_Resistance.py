@@ -1,4 +1,4 @@
-import numpy as np#空気抵抗ありの斜方投射 2次元
+import numpy as np#Projectile_Motion_with_Air_Resistance
 import matplotlib.pyplot as plt
 
 m = 1.0      
