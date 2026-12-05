@@ -1,4 +1,4 @@
-import numpy as np#単振り子のシミュレーション（非線形）
+import numpy as np#Nonlinear_Pendulum_Simulation
 import matplotlib.pyplot as plt
 
 m=1
