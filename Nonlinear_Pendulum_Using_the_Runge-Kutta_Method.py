@@ -1,4 +1,4 @@
-from scipy.integrate import solve_ivp#Runge–Kutta method
+from scipy.integrate import solve_ivp #Nonlinear_Pendulum_Using_the_Runge-Kutta_Method_5
 import numpy as np
 import matplotlib.pyplot as plt
 
