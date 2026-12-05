@@ -1,4 +1,4 @@
-import numpy as np#減衰振動の波形
+import numpy as np#減衰振動の波形 #1
 import matplotlib.pyplot as plt
 
 t = np.linspace(0, 10, 500)

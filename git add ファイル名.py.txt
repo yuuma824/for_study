@@ -21,8 +21,8 @@ git push
 ## 実行結果サンプル
 ![空気抵抗のある斜方投射](projectile_motion.png)
 
-git add README.md
-git commit -m "参考画像を追加"
+git add -A
+git commit -m "py3.pyをProjectile_Motion_with_Air_Resistance.pyに変更"
 git push
 
 py2.py	Simple Harmonic Oscillator Simulation
