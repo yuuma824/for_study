@@ -17,9 +17,7 @@ Pythonを用いての実装、学習記録をまとめています
 ![空気抵抗のある斜方投射](2D_Projectile_Motion_with_Air_Resistance.png)
 
 ## 実行結果サンプル
-![万有引力による惑星運動]
-(Elliptical_Orbits_of_Planets_Due_to_Universal_Gravitation.png)
+![万有引力による惑星運動](Elliptical_Orbits_of_Planets_Due_to_Universal_Gravitation.png)
 
 ## 実行結果サンプル
-![一次元ランダムウォーク]
-(1D_Random_Walk.png)
+![一次元ランダムウォーク](1D_Random_Walk.png)
