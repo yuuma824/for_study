@@ -21,3 +21,6 @@ Pythonを用いての実装、学習記録をまとめています
 
 ## 実行結果サンプル
 ![一次元ランダムウォーク](1D_Random_Walk.png)
+
+## 実行結果サンプル
+![荷電粒子螺旋運動](Helical_Motion_Charged_Particle.png)
