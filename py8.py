@@ -1,4 +1,4 @@
-from scipy.integrate import solve_ivp #一様磁場中の荷電粒子の運動
+from scipy.integrate import solve_ivp #Helical_Motion_Charged_Particle_8
 import numpy as np
 import matplotlib.pyplot as plt
 
