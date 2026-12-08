@@ -6,10 +6,6 @@
 ## 概要
 Pythonを用いての実装、学習記録をまとめています
 
-## ファイル構成
-* `py2.py` 〜 `py n.py` : 物理シミュレーション
-* `ex1.py` 〜 `ex n.py` : 際しての復習、基礎文法
-
 ## 使用環境
 * Python 3.14
 
@@ -24,3 +20,9 @@ Pythonを用いての実装、学習記録をまとめています
 
 ## 実行結果サンプル
 ![荷電粒子螺旋運動](Helical_Motion_Charged_Particle.png)
+
+## 実行結果サンプル
+![二次元イジングモデル_1](The_Metropolis_Method_for_the_IsingModel_1.png)
+
+## 実行結果サンプル
+![二次元イジングモデル_2](The_Metropolis_Method_for_the_IsingModel_2.png)
