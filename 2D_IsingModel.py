@@ -27,7 +27,8 @@ for step in range(steps):
 
 print(f"1スピンあたりの平均磁化{np.mean(spins)}")
 
+plt.rcParams['font.family'] = 'Meiryo'
 plt.imshow(spins, cmap = 'coolwarm')
 plt.colorbar()
-plt.title(f"温度{T}, 1スピンあたりの平均磁化{np.mean(spins)}の2D_IsingModel")
+plt.title(f"温度:T={T}, 1スピンあたりの平均磁化:m={np.mean(spins)}の 2D_IsingModel")
 plt.show()
