@@ -1,4 +1,4 @@
-import numpy as np #Simple_Harmonic_Oscillator_Simulation py2
+import numpy as np #Simple_Harmonic_Oscillator_Simulation_py2
 import matplotlib.pyplot as plt 
 
 
