@@ -13,7 +13,7 @@ right = spins[i, (j+1)%N]
 
 nb_sum = up + down + left + right
 
-print("右下カド(9, 9)のスピン:", spins[99, 99])
+print("右下カド(99, 99)のスピン:", spins[99, 99])
 print("上下左右4マスの合計 nb_sum:", nb_sum)
 
 plt.imshow(spins, cmap = 'coolwarm')
