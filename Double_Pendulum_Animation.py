@@ -1,4 +1,4 @@
-from scipy.integrate import solve_ivp #SDouble_Pendulum_Animation_py7
+from scipy.integrate import solve_ivp #SDouble_Pendulum_Animation
 from matplotlib.animation import FuncAnimation
 import numpy as np
 import matplotlib.pyplot as plt

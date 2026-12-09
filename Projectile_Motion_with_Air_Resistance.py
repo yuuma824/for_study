@@ -1,4 +1,4 @@
-import numpy as np#Projectile_Motion_with_Air_Resistance_py3
+import numpy as np#Projectile_Motion_with_Air_Resistance
 import matplotlib.pyplot as plt
 
 m = 1.0      

@@ -1,4 +1,4 @@
-import numpy as np#Nonlinear_Simple_Pendulum　#2
+import numpy as np#Nonlinear_Simple_Pendulum　
 import matplotlib.pyplot as plt
 
 dt = 0.01

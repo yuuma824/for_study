@@ -1,4 +1,4 @@
-import numpy as np #Elliptical_Orbits_of_Planets_Due_to_Universal_Gravitation #4
+import numpy as np #Elliptical_Orbits_of_Planets_Due_to_Universal_Gravitation 
 from scipy.integrate import solve_ivp
 import matplotlib.pyplot as plt
 

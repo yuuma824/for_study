@@ -1,4 +1,4 @@
-from scipy.integrate import solve_ivp #Simulation_of_a_Double_Pendulum_py6
+from scipy.integrate import solve_ivp #Simulation_of_a_Double_Pendulum
 import numpy as np
 import matplotlib.pyplot as plt
 

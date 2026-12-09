@@ -1,4 +1,4 @@
-import numpy as np#減衰振動の波形 #1
+import numpy as np#Waveform_of_Damped_Oscillation
 import matplotlib.pyplot as plt
 
 t = np.linspace(0, 10, 500)

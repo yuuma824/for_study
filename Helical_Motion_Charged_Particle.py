@@ -1,4 +1,4 @@
-from scipy.integrate import solve_ivp #Helical_Motion_Charged_Particle_8
+from scipy.integrate import solve_ivp #Helical_Motion_Charged_Particle
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -12,12 +12,10 @@ t_max=20.0
 t=np.arange(0,t_max,dt)
 
 def HelicalMotion(t, state):
-
- r = state[0:3]
- v = state[3:6]
- a = (q/m) * np.cross(v, B) 
-     
- return [*v, *a]
+    r = state[0:3]
+    v = state[3:6]
+    a = (q/m) * np.cross(v, B) 
+    return [*v, *a]
 
 
 initial=r0+v0

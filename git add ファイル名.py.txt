@@ -1,42 +1,90 @@
-git add ファイル名.py
-git commit -m "ここにコメント"
+基本の追加、コメントの仕方
+git add 名前.py
+git commit -m "コードを追加"
 git push
 
+
+git add ex8.py
+git commit -m "コードを追加"
+git push
+
+
+基本のREADMEの作成
 git add README.md
 git commit -m "READMEを追加"
 git push
 
+全部まとめて一括変更
 git add .
-git commit -m "シミュレーション結果のグラフ画像を追加"
+git commit -m "内容を少し変更"
 git push
 
-git add .
-git commit -m "ex2.pyのファイル名を変更"
-git push
-
-git add 2D_Projectile_Motion_with_Air_Resistance.py
-git commit -m "コードを追加"
-git push
+READMEへの追加文例
+## 実行結果サンプル
+![空気抵抗のある斜方投射]
+(写真のやつの名前.png)
 
 ## 実行結果サンプル
-![空気抵抗のある斜方投射](projectile_motion.png)
+![二次元イジングモデル_1]
+(The_Metropolis_Method_for_the_IsingModel_1.png)
 
-git add -A
-git commit -m "py3.pyをProjectile_Motion_with_Air_Resistance.pyに変更"
+Helical_Motion_Charged_Particle
+
+名前の変え方
+git add 旧名.py 新名.py
+git commit -m "旧名.pyを新名.pyに変更"
 git push
 
-py2.py	Simple Harmonic Oscillator Simulation
-py3.py	Projectile Motion with Air Resistance
-py4.py	Nonlinear Pendulum Simulation
-py5.py	Nonlinear Pendulum Using the Runge-Kutta Method
-py6.py	Double Pendulum Simulation
-py7.py	Double Pendulum Animation
-py8.py	Helical Motion of a Charged Particle in a Magnetic Field
-py9.py	Helical Motion in a Uniform Magnetic Field
-py10.py	Electric Potential of an Electric Dipole
-py11.pydamped_pendulum.pyDamped Pendulum Simulation (減衰振り子)  
-py12.pywien_filter.pyWien Filter (Velocity Selector) (速度選択器)   
-py13.pyplanetary_orbit.pyPlanetary Orbit under Universal Gravitation (万有引力による惑星軌道)   py14.py1d_random_walk.py1D Random Walk (1次元ランダムウォーク)   
-py15.py2d_ising_model.py2D Ising Model via Metropolis Algorithm (メトロポリス法による2次元イジング模型)   py16.pymajority_vote_model.py2D Majority Vote Model (2次元多数決モデル)   
-py17.pymajority_vote_animation.py2D Majority Vote Model (Animation) (多数決モデルのアニメーション)   
 
+git add py9.py Helical_Motion_Uniform_Field.py
+git commit -m "py9.pyをHelical_Motion_Uniform_Field.pyに変更"
+git push
+
+写真の追加、コメントの仕方
+git add 名前.png
+git commit -m "写真を追加"
+git push
+
+git add Double-Well_Potential_via_Finite_Difference_Method.png
+git commit -m "写真を追加"
+git push
+
+git add py7.py Double_Pendulum_Animation.py
+git commit -m "py7.pyをDouble_Pendulum_Animation.pyに変更"
+git push
+
+plt.axis('equal') の代わりに plt.gca().set_aspect('equal')
+
+r2[r2 < 0.15] = 0.15
+
+
+
+• py9.py Helical_Motion_Uniform_Field
+• py10.py Electric_Dipole_Potential
+• py11.py Damped_Pendulum
+• py12.py Wien_Filter
+• py13.py Planetary_Orbit
+• py14.py 1D_Random_Walk
+• py15.py 2D_Ising_Model
+• py16.py 2D_Majority_Vote
+• py17.py 2D_Majority_Vote_Anim
+
+plt.rcParams['font.family'] = 'Meiryo' 日本語対応
+
+A[条件式] = 置き換える値
+
+# ① 変化率（微分）を返す関数を定義する
+def ode_func(t, state):
+    x, v = state          # 今の状態（1次元配列）を分解して取り出す
+    dxdt = v
+    dvdt = -k * x
+    return [dxdt, dvdt]   # 必ず「state と同じ順番」で微分のリストを返す
+
+# ② 初期状態（t = t_start のときの state）を1次元リストで用意する
+initial_state = [1.0, 0.0]
+
+# ③ 記録したい時刻の1次元配列を用意する
+t_eval = np.linspace(0, 10, 500)
+
+# ④ ソルバーを実行し、結果オブジェクトを sol に受け取る
+sol = solve_ivp(ode_func, [0, 10], initial_state, t_eval=t_eval)
