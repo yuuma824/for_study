@@ -29,3 +29,6 @@ Pythonを用いての実装、学習記録をまとめています
 
 ## 実行結果サンプル
 ![2次元波動干渉](Two-D_Wave_Interference.png)
+
+## 実行結果サンプル
+![2次元波動干渉_3D](Two-D_Wave_Interference_3D.png)
