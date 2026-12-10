@@ -26,3 +26,6 @@ Pythonを用いての実装、学習記録をまとめています
 
 ## 実行結果サンプル
 ![二次元イジングモデル_2](The_Metropolis_Method_for_the_IsingModel_2.png)
+
+## 実行結果サンプル
+![2次元波動干渉](Two-D_Wave_Interference.png)
