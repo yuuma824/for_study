@@ -1,4 +1,4 @@
-from scipy.integrate import solve_ivp  #減衰振り子
+from scipy.integrate import solve_ivp  #Damped_Pendulum
 import numpy as np
 import matplotlib.pyplot as plt
 
